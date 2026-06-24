@@ -1,0 +1,17 @@
+.navbar{
+    background-color: #747474;
+    padding: 10px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: hsl(0, 80%, 8%);
+    text-decoration: none;
+}
+.headerpic{
+    width: 100%;
+    height: 300px;
+}
+.headerText{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: hsl(59, 100%, 50%);
+}   
